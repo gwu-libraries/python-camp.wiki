@@ -1,0 +1,66 @@
+This guide provides documentation for managing a regular instance of Python Camp. For documentation on the Python Camp textbook and course materials, see the [README](https://github.com/gwu-libraries/python-camp#).
+
+## Admin Setup
+
+1. Templates for email communications, application and evaluation forms, and a participant roster can be found in the Python Camp shared Google Drive.
+2. Google App scripts automate creation of documents specific to each Camp.
+3. We are currently using the GW Coders Slack workspace for asynchronous communication with participants.
+4. GitHub Classroom supports autograded homework exercises.
+5. We use GW LAI's hosted instance of JupyterHub for the Python Camp computing environment.
+
+## Preparing for the next Camp
+
+### Setting up Google Drive
+
+The following instructions should be done in order (so as to take advantage of the automated Google App scripts).
+
+#### Slack
+
+1. In the GW Coders workspace, create a new Slack channel specific to this Python Camp (e.g., `python-camp-spring-2024`). 
+
+#### GitHub Classroom
+
+2. Create a new [GitHub classroom](https://classroom.github.com/classrooms), using the `GW-Python-Camp` organization.
+   - The roster can be created later.
+3. Create a new assignment associated with this classroom. The following are the current details:
+   - Assignment title: `Python Camp Homework (Final)`
+   - Visibility: Private
+   - Grant students admin access: Yes
+   - Template repository: `gwu-libraries/python-camp-hw-final-gr`
+4. Add an autograding test to the assignment:
+   - Method: `run command`
+   - Test name: `hw-final-gr-test`
+   - Run command: `homework_nb=HW_Final_GR.ipynb python3 course-utils/autograder.py`
+5. Create the assignment.
+
+#### Google Drive
+
+6. Open the spreadsheet **Python Camp Variables** from the Python Camp shared Drive.
+7. On the **Details** tab, create a new row at the **bottom** and enter the information for the upcoming camp. 
+   - Dates should be entered in the following format: e.g., `1/7/2024`. 
+   - Text will appear as entered here on the auto-generated Python Camp documents.
+8. On the **Links** tab, update the following cells, using the URL's for the Slack channel and GitHub assignment created above:
+   - GitHub Assignment
+   - Slack Channel
+9. Open the `Templates` folder and update any template text as needed. Document placeholders (e.g., `{{camp-name}}`) will be replaced with text from the `Python Camp Variables` sheet when the new documents are created from the templates.
+10. Open the App Script file, `Python Camp Drive Setup`. 
+    - From the menu on the left, select the first script, `python_camp_drive_setup.gs`. 
+    - From the menu at the top, beside the `Run` and `Debug` buttons, select the `main` function from the dropdown menu. If `main` is not selected, **the script will not run properly.**
+    - Click the `Run` button to execute the script. Triggering this script will do several things:
+      - Create a new folder in the shared Python Camp drive with the name of the current Python Camp cohort.
+      - Create copies of all the template documents and forms, updating placeholder text with values from the Variables spreadsheet.
+      - Populate the `Links` tab on the Variables spreadsheet with links to forms and folders that will be shared with participants. (These links are also inserted into the `Python Camp Links` document created in the new cohort folder.
+    - If the Apps Script console prompts you to grant the script permissions, please accept the prompt.
+
+
+#### Application Form
+
+11. Within the cohort folder, open the `Python Camp Application Form` and  the `Form Text` document. Paste the text under the heading `Application Form` into the description field at the top of the application form. 
+12. Click the `Send` button on the form and create and copy the shortened URL.
+
+### Changes to the Python Camp website
+
+13. Update the following values in the `python-camp/_config.yml` file:
+   - `application_url` (using the URL from step 12 above)
+   - `application_deadline` and `current_semester` (using text values)
+   - Days and times of the Camp under `schedule`.
