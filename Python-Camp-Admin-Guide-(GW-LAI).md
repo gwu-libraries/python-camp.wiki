@@ -64,3 +64,10 @@ The following instructions should be done in order (so as to take advantage of t
    - `application_url` (using the URL from step 12 above)
    - `application_deadline` and `current_semester` (using text values)
    - Days and times of the Camp under `schedule`.
+
+## Managing Applications
+
+1. Open applications on the designated date: the `Python Camp Application Form` in the current cohort folder, select the `Responses` tab, and enable `Accepting responses`.
+2. Link to the `Python Camp Applications` spreadsheet (in the main folder of the Python Camp shared drive) by clicking the option to `Link to Sheets`. This action will create a new tab in the existing spreadsheet.
+3. Open the `Python Camp Applications` spreadsheet and rename the new tab, which will by default have a name starting with `Form Responses`, to the name of the current cohort, as it appears in the `Python Camp Variables` spreadsheet. 
+4. When the application deadline arrives, open the application form and disable responses from the `Responses` tab. Change the message text to something appropriate, e.g., "Applications for Python Camp [cohort name] have closed. Please visit the GW Libraries Events page to check for other opportunities to learn Python: https://library.gwu.edu/events."
