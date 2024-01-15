@@ -76,3 +76,16 @@ The following instructions should be done in order (so as to take advantage of t
    - The mailing list is divided into two groups: faculty/staff/University contacts, and previous/interested applicants. 
    - Each list has a corresponding email template on `Application Notice` document.
    - Before sending a message to the addresses on the `Interested/Previous Applicants` tab of the `Mailing List` spreadsheet, try to remove anyone who has subsequently enrolled in Python Camp. (We do not encourage repeat participation, so people who have already taken Python Camp should receive this notification.)
+
+## Sending Certificates
+
+1. Create the certificates using the Adobe InDesign template in the Python Camp shared drive, `Python Camp completion certificate.indd`. 
+   - Download the data from the current roster (in the cohort folder) as a CSV file.
+   - Using InDesign's [data merge](https://helpx.adobe.com/indesign/using/data-merge.html) feature, load the CSV file and select the `Name` column as the data source.
+   - Create the merged documents and export to PDF, using the option to create separate PDF files. Each file should be named `Python Camp completion certificate_N.pdf`, where `N` is a sequential two-digit number,starting with `01`. **It is important that the order of the PDF files correspond to the order of names on the roster.** The script will use the order represented by the document names to match PDF's to participants.
+   - Upload the PDF files to a folder _within_ the current cohort folder; name this subfolder `certificates`.
+2. Download the list of submitted assignments ("grades") for the final homework on GitHub Classroom. Import this CSV into the roster spreadsheet, importing the data as a new sheet. Name this sheet `certificates`.
+3. The script will use the `roster_identifier` column on the `certificates` sheet to identify participants who should receive a certificate. The emails in this column should match the emails in the `Emails` column on `Sheet1` of the roster. If a participant who should receive a certificate is not listed on the `certificates` sheet, simply add the email address to the bottom of the `roster_identifier` column. But please make sure that the email address matches exactly the email address used on the roster, or else the certificate will not be sent. 
+4. Run the `mailer_main` function in the `python_camp_certificates.gs` script in the `Python Camp Drive Setup` script file. The script creates draft email messages in the script user's email account, one per certificate, and the PDF is renamed and attached to the email draft. **The script does not send the emails automatically**, in order to provide for quality control (i.e., an opportunity to ensure that each participant receives the correct certificate). 
+5. Certificate files that are matched to participants on the `certificates` tab of the roster are moved to a `sent` folder within the `certificates` folder. Thus, running the script multiple times will not result in participants receiving duplicate emails.
+6. In your GW Gmail account, find the messages in the `Drafts` folder and send them. It is a good idea to spot check the attachments to make sure that the certificates are attached to the correct emails. 
