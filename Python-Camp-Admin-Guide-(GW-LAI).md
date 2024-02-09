@@ -70,12 +70,13 @@ The following instructions should be done in order (so as to take advantage of t
 1. Open applications on the designated date: the `Python Camp Application Form` in the current cohort folder, select the `Responses` tab, and enable `Accepting responses`.
 2. Link to the `Python Camp Applications` spreadsheet (in the main folder of the Python Camp shared drive) by clicking the option to `Link to Sheets`. This action will create a new tab in the existing spreadsheet.
 3. Open the `Python Camp Applications` spreadsheet and rename the new tab, which will by default have a name starting with `Form Responses`, to the name of the current cohort, as it appears in the `Python Camp Variables` spreadsheet. 
-4. When the application deadline arrives, open the application form and disable responses from the `Responses` tab. Change the message text to something appropriate, e.g., "Applications for Python Camp [cohort name] have closed. Please visit the GW Libraries Events page to check for other opportunities to learn Python: https://library.gwu.edu/events."
-5. Send notifications to the contacts on the `Python Camp Mailing List` spreadsheet in the shared drive. 
+4. Send notifications to the contacts on the `Python Camp Mailing List` spreadsheet in the shared drive. 
    - Updated templates for the emails can be found in the current cohort folder, in the document `Application Notice [Cohort Name]`.
    - The mailing list is divided into two groups: faculty/staff/University contacts, and previous/interested applicants. 
    - Each list has a corresponding email template on `Application Notice` document.
    - Before sending a message to the addresses on the `Interested/Previous Applicants` tab of the `Mailing List` spreadsheet, try to remove anyone who has subsequently enrolled in Python Camp. (We do not encourage repeat participation, so people who have already taken Python Camp should receive this notification.)
+5. When the application deadline arrives, open the application form and disable responses from the `Responses` tab. Change the message text to something appropriate, e.g., "Applications for Python Camp [cohort name] have closed. Please visit the GW Libraries Events page to check for other opportunities to learn Python: https://library.gwu.edu/events."
+6. Once applicants have been selected, send an email with the link to the Python Camp Invitation form, which asks them to confirm their intention to attend. The text for this email can be found in the Cohort folder, in the Notification document. This document also has text for sending to applicants who were not accepted, should there be any. 
 
 ## Sending Certificates
 
