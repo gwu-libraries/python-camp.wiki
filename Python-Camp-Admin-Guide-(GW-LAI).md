@@ -76,7 +76,7 @@ The following instructions should be done in order (so as to take advantage of t
    - Each list has a corresponding email template on `Application Notice` document.
    - Before sending a message to the addresses on the `Interested/Previous Applicants` tab of the `Mailing List` spreadsheet, try to remove anyone who has subsequently enrolled in Python Camp. (We do not encourage repeat participation, so people who have already taken Python Camp should receive this notification.)
 5. When the application deadline arrives, open the application form and disable responses from the `Responses` tab. Change the message text to something appropriate, e.g., "Applications for Python Camp [cohort name] have closed. Please visit the GW Libraries Events page to check for other opportunities to learn Python: https://library.gwu.edu/events."
-6. Once applicants have been selected, send an email with the link to the Python Camp Invitation form, which asks them to confirm their intention to attend. The text for this email can be found in the Cohort folder, in the Notification document. This document also has text for sending to applicants who were not accepted, should there be any. 
+6. Once applicants have been selected, send an email with the link to the `Python Camp Invitation` form, which asks them to confirm their intention to attend. The text for this email can be found in the Cohort folder, in the `Notification` document. This document also has text for sending to applicants who were not accepted, should there be any. Text to insert at the top of the invitation form can be found in the `Form Text` document.  
 
 ## Sending Certificates
 
