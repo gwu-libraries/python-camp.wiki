@@ -81,7 +81,15 @@ The following instructions should be done in order (so as to take advantage of t
 8. From the `Python Camp Drive Setup` scripts, run the `roster_main` function under `python_camp_roster_setup`.
    - The script checks for matches on all provided email addresses between the original application responses for this cohort (on the `Python Camp Applications` spreadsheet) and the responses on the confirmation sheet (created in step 7 above). If the script flags applicants who could not be matched on email address, you can re-run the script after manually finding and correcting the mismatched emails. 
    - The script will populate the `Python Camp [Cohort Name] Roster` sheet in the current cohort folder, distributing participants into groups to ensure a mix of experience (based on the responses to the multiple-choice question on the application form).
-9. From the `Invitation Responses` sheet, collect GW user ID's for ITL to create JupyterHub accounts. This is currently a manual process, though the following formula, inserted into a blank column on the responses sheet, can help: `=IFERROR(REGEXEXTRACT(C2, "^([a-z0-9_]+)@gw.+\.edu"), E2)` (assuming that the GW email address is in column C, and the optional User ID is in column E). For registrants who did not supply a valid GW user ID, it will be necessary to contact them directly. ITL needs the User ID to create the Jupyter Hub account for each Camp participant.
+9. From the `Invitation Responses` sheet, collect GW user ID's for ITL to create JupyterHub accounts. This is currently a manual process, though the following formula, inserted into a blank column on the responses sheet, can help: `=IFERROR(REGEXEXTRACT(C2, "^([a-z0-9_]+)@gw.+\.edu"), E2)` (assuming that the GW email address is in column C, and the optional User ID is in column E). For registrants who did not supply a valid GW user ID, it will be necessary to contact them directly. ITL needs the User ID to create the Jupyter Hub account for each Camp participant. Send these ID's to ITL with a request to create JupyterHub accounts.
+
+## Preparing for Camp
+
+1. About a week prior to the start of Camp, send an email to all confirmed participants using the text in the `Initial Email` section of the `Instructions for Participants` document in the current cohort folder.
+2. Open the `Python Camp Roster` sheet in the cohort folder and share it with confirmed participants, granting them editing rights.
+3. Share the `Team Folder` subfolder within the cohort folder, granting confirmed participants `Contributor` rights.
+4. Open the Slack channel from the link in the `Python Camp Variables` sheet, `Links` tab (in the root of the Python Camp drive), and invite all confirmed participants to the channel.
+
 
 ## Sending Certificates
 
