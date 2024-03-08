@@ -64,6 +64,8 @@ The following instructions should be done in order (so as to take advantage of t
    - `application_url` (using the URL from step 12 above)
    - `application_deadline` and `current_semester` (using text values)
    - Days and times of the Camp under `schedule`.
+14. Update the link to the Python Camp links document (from the cohort folder on Google Drive) in the `homework.md` file in `python-camp/textbook`. 
+15. Update the links in `notebooks/lessons/1_2_from_data_to_code.ipynb` to the GW Schedule of Classes. Even if the dataset is from a prior semester, the link should go to the current semester's schedule, as only there are the `Find Textbooks` links still live.
 
 ## Managing Applications
 
