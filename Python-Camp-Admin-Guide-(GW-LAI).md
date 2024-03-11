@@ -91,6 +91,7 @@ The following instructions should be done in order (so as to take advantage of t
 2. Open the `Python Camp Roster` sheet in the cohort folder and share it with confirmed participants, granting them editing rights.
 3. Share the `Team Folder` subfolder within the cohort folder, granting confirmed participants `Contributor` rights.
 4. Open the Slack channel from the link in the `Python Camp Variables` sheet, `Links` tab (in the root of the Python Camp drive), and invite all confirmed participants to the channel.
+5. Open the GitHub Classroom for this cohort and update the classroom roster with the email addresses for the participants in this cohort.
 
 
 ## Sending Certificates
