@@ -97,7 +97,8 @@ The following instructions should be done in order (so as to take advantage of t
 ## Sending Certificates
 
 1. Create the certificates using the Adobe InDesign template in the Python Camp shared drive, `Python Camp completion certificate.indd`. 
-   - Download the data from the current roster (in the cohort folder) as a CSV file.
+   - Download the data from the current roster (in the cohort folder) as a CSV file. 
+   - Delete the first row from the CSV file, so that the headers appear in the first row, including the `Name` column.
    - Using InDesign's [data merge](https://helpx.adobe.com/indesign/using/data-merge.html) feature, load the CSV file and select the `Name` column as the data source.
    - Create the merged documents and export to PDF, using the option to create separate PDF files. Each file should be named `Python Camp completion certificate_N.pdf`, where `N` is a sequential two-digit number,starting with `01`. **It is important that the order of the PDF files correspond to the order of names on the roster.** The script will use the order represented by the document names to match PDF's to participants.
    - Upload the PDF files to a folder _within_ the current cohort folder; name this subfolder `certificates`.
