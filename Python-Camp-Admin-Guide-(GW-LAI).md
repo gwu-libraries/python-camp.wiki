@@ -30,7 +30,7 @@ The following instructions should be done in order (so as to take advantage of t
 4. Add an autograding test to the assignment:
    - Method: `run command`
    - Test name: `hw-final-gr-test`
-   - Run command: `homework_nb=HW_Final_GR.ipynb python3 course-utils/autograder.py`
+   - Run command: `homework_nb=HW_Final_GR.ipynb python3 course_utils/autograder.py`
 5. Create the assignment.
 
 #### Google Drive
